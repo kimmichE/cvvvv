@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV - Jean Dupont</title>
+  <style>
+    :root {
+      --bg: #f9f9f9;
+      --text: #222;
+      --primary: #3b82f6;
+      --card: #ffffff;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    body.dark {
+      --bg: #121212;
+      --text: #f1f1f1;
+      --primary: #60a5fa;
+      --card: #1f1f1f;
+      --shadow: rgba(255, 255, 255, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: var(--card);
+      box-shadow: 0 0 20px var(--shadow);
+      border-radius: 16px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--primary);
+    }
+
+    .info {
+      flex: 1;
+    }
+
+    .info h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      color: var(--primary);
+    }
+
+    .info p {
+      margin: 0.3rem 0;
+    }
+
+    .toggle-btn {
+      float: right;
+      margin-top: -2rem;
+      background: none;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      transition: 0.3s;
+    }
+
+    .toggle-btn:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .section {
+      margin-top: 2rem;
+    }
+
+    .section h2 {
+      border-left: 4px solid var(--primary);
+      padding-left: 0.5rem;
+      margin-bottom: 0.8rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .toggle-btn {
+        float: none;
+        margin: 1rem auto;
+        display: block;
+      }
+    }
+
+
+
+
+
+    .section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+  </style>
+</head>
+<body class="dark">
+  <div class="container">
+
+
+    <div class="header">
+      <img src="IMG_20240516_080624_073.jpg" alt="Photo de profil" class="photo" />
+      <div class="info">
+        <h1>Mohammed Talambouti</h1>
+        <p>Développeur Web Front-end</p>
+        <p>📍 kenitra , maroc | 📞 06 35 39 50 28 | ✉️ mohmmedtalambouti@email.com</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🎯 Profil</h2>
+      <p>Développeur passionné par le web et les technologies modernes. J'aime créer des applications performantes, esthétiques et accessibles.</p>
+    </div>
+
+<div class="section">
+  <h2>💼 Expérience</h2>
+  <ul>
+    <li><strong>Autodidacte</strong> – Pratique du développement web à la maison depuis 2019</li>
+    <li>Création de projets personnels (sites web, mini-apps)</li>
+    <li>Participation à des forums, tutoriels, et défis de code en ligne</li>
+  </ul>
+</div>
+
+   <div class="section">
+  <h2>🎓 Formation</h2>
+  <ul>
+    <li><strong>Autodidacte</strong> – Apprentissage personnel du développement web depuis 2024</li>
+    <li>Cours en ligne suivis : OpenClassrooms, FreeCodeCamp, YouTube, Udemy</li>
+    <li>Pratique régulière sur des projets personnels et contributions GitHub</li>
+  </ul>
+</div>
+
+    <div class="section">
+      <h2>🛠️ Compétences</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript, TypeScript</li>
+        <li>GitHub</li>
+        <li>Responsive Design, Accessibilité</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🌐 Langues</h2>
+      <ul>
+        <li>Arabic (ma langue materelle)</li>
+        <li>Français (professionnel)</li>
+        <li>Anglais (professionnel)</li>
+        <li>Allmande (basic)</li>
+      </ul>
+    </div>
+  </div>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll('.section');
+    sections.forEach((section, index) => {
+      setTimeout(() => {
+        section.classList.add('visible');
+      }, index * 300); // décalage de 300ms entre chaque section
+    });
+  });
+
+
+</script>
+
+</body>
+</html>
